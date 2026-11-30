@@ -13,7 +13,7 @@
 		'dependencies' => array(
 			
 		),
-		'version' => '737cf5bb9baf49e31b95',
+		'version' => '6aba13b1af2c1fd56fdd',
 		'type' => 'module'
 	),
 	'site-additional-css/site-additional-css.js' => array(
@@ -37,7 +37,7 @@
 		'dependencies' => array(
 			'wp-polyfill'
 		),
-		'version' => '69fd0a68cd314def3833',
+		'version' => '893686535f5b4ed81f99',
 		'type' => 'module'
 	),
 	'wpcom-blocks-code-worker/wpcom-blocks-code-worker.js' => array(

@@ -3,5 +3,5 @@
 		'wp-data',
 		'wp-url'
 	),
-	'version' => '4145e7e2a628a5a071ea'
+	'version' => 'c117f33c327ea918a647'
 );
