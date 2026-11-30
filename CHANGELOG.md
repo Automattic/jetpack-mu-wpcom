@@ -51,6 +51,7 @@ This is an alpha version! The changes listed here are not final.
 - Activity Log: Show the native Activity Log page under Jetpack on Simple sites instead of linking to WordPress.com.
 - Admin bar: Exclude P2 sites from the "Free domain" upsell experiment.
 - Admin bar: Keep the "Edit Profile" label instead of renaming it to "My Profile".
+- Admin bar: Use the WordPress 7.2 cart icon on WordPress.com.
 - Admin menu: drop the removed Blaze Ads migration notice from the Tools submenu order.
 - Admin menu: Sort the Jetpack menu on WordPress.com alphabetically, with My Jetpack at the top and Settings at the bottom.
 - Admin menu and dashboard widget: Link the Hosting menu item and the Hosting Overview button straight to the site's page in the dashboard instead of redirecting through the Overview page.
