@@ -69,6 +69,7 @@ This is an alpha version! The changes listed here are not final.
 - Dashboard: Track widget moves as their own event, record when Screen Options closes, and count clicks in widget menus and popups.
 - Expiry notices: Show the plan expiry notice's content, timing and CTAs in My Jetpack's own plan expiry notice.
 - Feature Flags: Show on the Tools > Feature Flags screen when code changed a flag's effective value, and fix the effective value of all-digit flag names.
+- Global Styles: Rename "premium styles" to "site styles" in the notices, admin bar and launchpad copy.
 - Gravatar Hovercards: Update @gravatar-com/hovercards to 0.17.0, which adds defensive escaping of Gravatar profile data.
 - Jetpack AI: Only turn on Scheduled tasks for WordPress.com Simple sites with the Scheduled tasks sticker.
 - Launchpad: Give sites created after the no-guidance cutoff no setup guidance unless they use the AI Launchpad.
