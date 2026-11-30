@@ -11,7 +11,7 @@
 		"automattic/block-delimiter": "^0.4.3",
 		"automattic/jetpack-agents-manager": "^0.12.14-alpha",
 		"automattic/jetpack-assets": "^5.0.22-alpha",
-		"automattic/jetpack-blocks": "^4.0.1",
+		"automattic/jetpack-blocks": "^4.0.2-alpha",
 		"automattic/jetpack-classic-theme-helper": "^0.15.15-alpha",
 		"automattic/jetpack-comments": "^0.9.4-alpha",
 		"automattic/jetpack-compat": "^5.0.1",
@@ -26,7 +26,7 @@
 		"automattic/jetpack-rtc": "^0.2.1-alpha",
 		"automattic/jetpack-stats-admin": "^0.41.2-alpha",
 		"automattic/jetpack-status": "^7.1.2",
-		"automattic/jetpack-wp-build-polyfills": "^0.8.0",
+		"automattic/jetpack-wp-build-polyfills": "^0.8.1-alpha",
 		"automattic/scheduled-updates": "^0.15.1-alpha",
 		"scssphp/scssphp": "2.1.0",
 		"symfony/filesystem": "^6.0.0",
@@ -37,7 +37,7 @@
 		"automattic/jetpack-podcast": "^2.2.10-alpha",
 		"brain/monkey": "^2.6.2",
 		"automattic/phpunit-select-config": "^1.0.12",
-		"automattic/jetpack-monetize": "^0.4.0"
+		"automattic/jetpack-monetize": "^0.4.1-alpha"
 	},
 	"suggest": {
 		"automattic/jetpack-autoloader": "Allow for better interoperability with other plugins that use this package."
@@ -82,11 +82,6 @@
 				"packages/ads",
 				"packages/videopress"
 			]
-		}
-	},
-	"config": {
-		"allow-plugins": {
-			"roots/wordpress-core-installer": true
 		}
 	}
 }
