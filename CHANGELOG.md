@@ -50,6 +50,7 @@ This is an alpha version! The changes listed here are not final.
 - Themes: Record Marketplace tab purchase clicks, installs of WordPress.com themes, and where theme switches and installs start.
 - Themes: Show the Marketplace tab on the Add Themes screen of Simple sites, where a theme both directories list shows as the WordPress.com copy. Behind the wpcom-themes-marketplace-tab feature flag.
 - Themes: with the Marketplace tab on, lead a theme search with up to two matching partner themes, priced and ready to buy.
+- Themes tab: Mark partner themes the site already owns, so the Add Themes screen can offer Install instead of Subscribe.
 
 ### Changed
 - Activity Log: Show the native Activity Log page under Jetpack on Simple sites instead of linking to WordPress.com.
@@ -146,6 +147,7 @@ This is an alpha version! The changes listed here are not final.
 - SEO: Place the SEO dashboard above Settings in the Jetpack menu.
 - Sidebar notice: Fix the Dismiss button on admin pages other than the Dashboard.
 - Themes: keep the Feature Filter on the Marketplace tab, narrowing its themes instead of switching to WordPress.org themes.
+- Themes tab: Ask WordPress.com only once per page load when a theme lookup fails, so an outage no longer stacks up timeouts.
 
 ## [6.11.0] - 2026-10-14
 ### Security
