@@ -78,6 +78,7 @@ This is an alpha version! The changes listed here are not final.
 - Feature Flags: Show on the Tools > Feature Flags screen when code changed a flag's effective value, and fix the effective value of all-digit flag names.
 - Global Styles: Rename "premium styles" to "site styles" in the notices, admin bar and launchpad copy.
 - Gravatar Hovercards: Update @gravatar-com/hovercards to 0.17.0, which adds defensive escaping of Gravatar profile data.
+- Holiday Snow: Hide the snow for visitors who ask for reduced motion.
 - Jetpack AI: Only turn on Scheduled tasks for WordPress.com Simple sites with the Scheduled tasks sticker.
 - Launchpad: Give sites created after the no-guidance cutoff no setup guidance unless they use the AI Launchpad.
 - Launch site: Open the updated launch flow from wp-admin, and return to the screen it started from.
