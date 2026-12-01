@@ -11,6 +11,7 @@ This is an alpha version! The changes listed here are not final.
 
 ### Security
 - Verbum: Escape comment form settings synced from Jetpack sites.
+- Verbum: Remove Facebook sign-in so the auth endpoint no longer returns Facebook profile data from a cookie.
 
 ### Added
 - Add a Protect page to wp-admin on WordPress.com sites, offering an upgrade or activation for sites where Protect is not available yet. Registered but not linked from the menu.
