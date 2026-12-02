@@ -150,6 +150,7 @@ This is an alpha version! The changes listed here are not final.
 - Media: Let the Audio and Podcast Episode blocks upload .m4a files on sites that allow them.
 - Plugins: Stop the Marketplace tab from rechecking plugin updates once per installed product, which could time out the Add Plugins screen.
 - Premium Analytics: Show the Ads section on Simple sites approved for WordAds, whatever their plan, as classic Stats does.
+- Reposts: Send the pingback from a repost a few minutes after publishing, so the original's author gets a repost notification instead of a duplicate pingback.
 - SEO: Place the SEO dashboard above Settings in the Jetpack menu.
 - Sidebar notice: Fix the Dismiss button on admin pages other than the Dashboard.
 - Themes: keep the Feature Filter on the Marketplace tab, narrowing its themes instead of switching to WordPress.org themes.
