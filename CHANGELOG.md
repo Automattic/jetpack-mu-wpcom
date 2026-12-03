@@ -153,7 +153,6 @@ This is an alpha version! The changes listed here are not final.
 - Plugins: Show Marketplace prices on Add Plugins in the viewer's currency, as Calypso does, instead of the first viewer's or the server's.
 - Plugins: Stop the Marketplace tab from rechecking plugin updates once per installed product, which could time out the Add Plugins screen.
 - Premium Analytics: Show the Ads section on Simple sites approved for WordAds, whatever their plan, as classic Stats does.
-- React 19: make the `disable-gutenberg-react-19` sticker force the experiment off, drop the Atomic percentage rollout (Gutenberg defaults it on), and remove the duplicated incompatible-extension list.
 - Reposts: Send the pingback from a repost a few minutes after publishing, so the original's author gets a repost notification instead of a duplicate pingback.
 - SEO: Place the SEO dashboard above Settings in the Jetpack menu.
 - Sidebar notice: Fix the Dismiss button on admin pages other than the Dashboard.
