@@ -58,6 +58,7 @@ This is an alpha version! The changes listed here are not final.
 - Admin bar: Exclude P2 sites from the "Free domain" upsell experiment.
 - Admin bar: Keep the "Edit Profile" label instead of renaming it to "My Profile".
 - Admin bar: Make the cart and notifications unread dots light blue, to match the WordPress.com dashboard.
+- Admin bar: Turn the admin bar orange during a support session.
 - Admin bar: Use the WordPress 7.2 cart icon on WordPress.com.
 - Admin menu: drop the removed Blaze Ads migration notice from the Tools submenu order.
 - Admin menu: Sort the Jetpack menu on WordPress.com alphabetically, with My Jetpack at the top and Settings at the bottom.
