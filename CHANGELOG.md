@@ -88,6 +88,7 @@ This is an alpha version! The changes listed here are not final.
 - Marketplace tab: Say on each card when buying the plugin also needs a paid plan, and record it in the tab's click events.
 - Media: Keep the AI marker when converting HEIC uploads to JPEG.
 - Monetize: Open the Monetize page, where it's available, from the Launchpad's earning tasks, and describe it on the My Jetpack page.
+- My Jetpack: Link each feature's documentation to WordPress.com support on WordPress.com sites.
 - My Jetpack: On Atomic sites, send the Social and Podcast upgrades to WordPress.com's plan upgrade flow, showing only the plans that include them.
 - My Jetpack: On Atomic sites, send the VideoPress and Forms upgrades to WordPress.com's plan upgrade flow, showing only the plans that include them.
 - My Jetpack: On WoA, send the plan purchase link to WordPress.com's plan upgrade flow, hiding it where there is no plan to upgrade to, and the plan manage link to the site's WordPress.com purchases, hiding both on staging and agency-managed sites.
