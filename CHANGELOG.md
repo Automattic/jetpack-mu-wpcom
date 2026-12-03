@@ -149,6 +149,7 @@ This is an alpha version! The changes listed here are not final.
 - Global Styles: Make the premium styles notice in the Site Editor sidebar easier to read and match the admin color scheme.
 - Hide the WordPress Agent and its notice on WordPress.com sites that no longer have a plan granting Big Sky.
 - Jetpack Settings: Send the Google Analytics upgrade to the WordPress.com plans that include it.
+- Launch celebration: Land Reading settings launches on the Dashboard, offer a domain to paid sites without one, and show the celebration on AI-built sites before Site Setup opens.
 - Launch site: Hide the Launch site button while a migration into the site is in progress.
 - Media: Let the Audio and Podcast Episode blocks upload .m4a files on sites that allow them.
 - Plugins: Show Marketplace prices on Add Plugins in the viewer's currency, as Calypso does, instead of the first viewer's or the server's.

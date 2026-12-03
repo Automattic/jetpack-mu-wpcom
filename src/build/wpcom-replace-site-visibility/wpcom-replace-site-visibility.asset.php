@@ -15,5 +15,5 @@
 		'wp-router',
 		'wp-url'
 	),
-	'version' => '21a671c5546906af5b8a'
+	'version' => '9b34f4f40f9e42ee24e8'
 );
