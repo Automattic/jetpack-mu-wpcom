@@ -150,6 +150,7 @@ This is an alpha version! The changes listed here are not final.
 - Jetpack Settings: Send the Google Analytics upgrade to the WordPress.com plans that include it.
 - Launch site: Hide the Launch site button while a migration into the site is in progress.
 - Media: Let the Audio and Podcast Episode blocks upload .m4a files on sites that allow them.
+- Plugins: Show Marketplace prices on Add Plugins in the viewer's currency, as Calypso does, instead of the first viewer's or the server's.
 - Plugins: Stop the Marketplace tab from rechecking plugin updates once per installed product, which could time out the Add Plugins screen.
 - Premium Analytics: Show the Ads section on Simple sites approved for WordAds, whatever their plan, as classic Stats does.
 - Reposts: Send the pingback from a repost a few minutes after publishing, so the original's author gets a repost notification instead of a duplicate pingback.
