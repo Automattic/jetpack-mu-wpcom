@@ -96,6 +96,7 @@ This is an alpha version! The changes listed here are not final.
 - My Jetpack: On WoA, send the plan purchase link to WordPress.com's plan upgrade flow, hiding it where there is no plan to upgrade to, and the plan manage link to the site's WordPress.com purchases, hiding both on staging and agency-managed sites.
 - My Jetpack: Tag upgrades sent to WordPress.com plans with the source the caller names, so purchases can be attributed.
 - PayPal Payment Buttons: Forward the partner attribution code the site sends on merchant lookups and payment button calls made on its behalf.
+- Plugins: Keep the plugin that exactly matches a search first in Add Plugins results, and rank Marketplace matches by how closely their names match.
 - Plugins: Rename the Simple-site Plugins submenu item from "Add New Plugin" to "Add Plugin" to match core and every other WordPress.com site.
 - Protect, Backup: On WoA, send Scan upgrades from My Jetpack and the Protect page to WordPress.com's plan upgrade flow, showing only plans that include Scan, and My Jetpack's Scan manage link to WordPress.com. The Protect and Backup pages' own upgrade prompts use the same flow, and My Jetpack's Backup manage link opens the Backup page in wp-admin.
 - Protect: Add Protect to the Jetpack menu beside Scan, unless its dashboard is turned off, and send Protect's links to the Protect page instead of Calypso's Scan.
@@ -161,6 +162,7 @@ This is an alpha version! The changes listed here are not final.
 - Media: Let the Audio and Podcast Episode blocks upload .m4a files on sites that allow them.
 - Monetize: Load the Monetize page in WordPress.com API requests on sites that have its feature flag on, so Calypso links to it.
 - My Jetpack: Open the site's Backup page from the Backup card on plans without self-serve backups, not Jetpack Cloud.
+- Plugins: Show Marketplace matches for Add Plugins searches of more than one word.
 - Plugins: Show Marketplace prices on Add Plugins in the viewer's currency, as Calypso does, instead of the first viewer's or the server's.
 - Plugins: Stop the Marketplace tab from rechecking plugin updates once per installed product, which could time out the Add Plugins screen.
 - Premium Analytics: Show the Ads section on Simple sites approved for WordAds, whatever their plan, as classic Stats does.
