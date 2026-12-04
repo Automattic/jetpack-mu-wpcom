@@ -26,6 +26,7 @@
 		"automattic/jetpack-rtc": "^0.2.1-alpha",
 		"automattic/jetpack-stats-admin": "^0.41.2-alpha",
 		"automattic/jetpack-status": "^7.1.2",
+		"automattic/jetpack-wp-abilities": "^0.3.2-alpha",
 		"automattic/jetpack-wp-build-polyfills": "^0.8.2-alpha",
 		"automattic/scheduled-updates": "^0.15.1-alpha",
 		"scssphp/scssphp": "2.1.0",
