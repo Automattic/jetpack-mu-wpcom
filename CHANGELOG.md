@@ -127,6 +127,7 @@ This is an alpha version! The changes listed here are not final.
 - Address various PHP deprecation warnings.
 - Admin bar: Fix the vertical alignment of the WordPress.com logo on WordPress 7.2.
 - Admin bar: Keep the WordPress.com logo and site name icon working with the SVG admin bar icons of WordPress 7.2.
+- AI Assistant banner: Show the Dashboard banner to eligible administrators with MCP off when the WordPress Agent is unavailable or disabled.
 - AI Launchpad: Hide Site Setup on a site launched before Site Setup was started.
 - AI Launchpad: Keep the site icon in the toolbar after the Site Setup wizard saves a new site name.
 - AI Launchpad: Send a Site Setup visit to the Dashboard instead of a "page does not exist" error on WordPress 7.2.
