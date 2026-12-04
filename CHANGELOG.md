@@ -42,6 +42,7 @@ This is an alpha version! The changes listed here are not final.
 - My Jetpack (Simple): Add an intro banner that explains Jetpack and links admins to the plans page.
 - My Jetpack: Add Stats to the tools list on WordPress.com Simple sites, and describe Traffic as Google Analytics and site verification.
 - PayPal: Send product images through the platform proxy as a multipart upload, and let it delete one.
+- Plugins: Add a Discover tab to the Add Plugins screen, laid out like the WordPress.com plugin browser. The Marketplace tab is renamed Premium, and sites whose plan can't install plugins see an upgrade banner on every tab.
 - Premium Analytics: Limit the Stats Settings tab on Simple to the admin bar setting.
 - Premium Analytics: Register the VideoPress video page on sites whose plan includes VideoPress.
 - Proposals: Add staged changes to published posts and pages that an agent proposes, a person previews on the site, and the agent applies once the person approves in chat. Off by default behind the `proposals` feature flag.
@@ -97,6 +98,7 @@ This is an alpha version! The changes listed here are not final.
 - My Jetpack: Tag upgrades sent to WordPress.com plans with the source the caller names, so purchases can be attributed.
 - PayPal Payment Buttons: Forward the partner attribution code the site sends on merchant lookups and payment button calls made on its behalf.
 - Plugins: Keep the plugin that exactly matches a search first in Add Plugins results, and rank Marketplace matches by how closely their names match.
+- Plugins: Price Marketplace plugins by the month on Add Plugins, with the yearly price and its saving below, or a note when the purchase requires a plan upgrade. Checkout starts on the monthly term.
 - Plugins: Rename the Simple-site Plugins submenu item from "Add New Plugin" to "Add Plugin" to match core and every other WordPress.com site.
 - Protect, Backup: On WoA, send Scan upgrades from My Jetpack and the Protect page to WordPress.com's plan upgrade flow, showing only plans that include Scan, and My Jetpack's Scan manage link to WordPress.com. The Protect and Backup pages' own upgrade prompts use the same flow, and My Jetpack's Backup manage link opens the Backup page in wp-admin.
 - Protect: Add Protect to the Jetpack menu beside Scan, unless its dashboard is turned off, and send Protect's links to the Protect page instead of Calypso's Scan.
