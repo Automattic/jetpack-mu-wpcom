@@ -86,6 +86,7 @@ This is an alpha version! The changes listed here are not final.
 - Gravatar Hovercards: Update @gravatar-com/hovercards to 0.17.0, which adds defensive escaping of Gravatar profile data.
 - Holiday Snow: Hide the snow for visitors who ask for reduced motion.
 - Jetpack AI: Only turn on Scheduled tasks for WordPress.com Simple sites with the Scheduled tasks sticker.
+- Jetpack menu: Hide the Scan entry wherever Protect is in the menu, since Scan now only points to Protect.
 - Launchpad: Give sites created after the no-guidance cutoff no setup guidance unless they use the AI Launchpad.
 - Launch site: Open the updated launch flow from wp-admin, and return to the screen it started from.
 - Marketplace tab: Say on each card when buying the plugin also needs a paid plan, and record it in the tab's click events.
