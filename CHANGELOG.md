@@ -176,6 +176,7 @@ This is an alpha version! The changes listed here are not final.
 - SEO: Place the SEO dashboard above Settings in the Jetpack menu.
 - Sidebar notice: Fix the Dismiss button on admin pages other than the Dashboard.
 - Themes: keep the Feature Filter on the Marketplace tab, narrowing its themes instead of switching to WordPress.org themes.
+- Themes: on the Marketplace tab, show a partner theme's screenshot in its preview and open its demo site in a new tab, since some demos cannot be embedded.
 - Themes tab: Ask WordPress.com only once per page load when a theme lookup fails, so an outage no longer stacks up timeouts.
 
 ## [6.11.0] - 2026-10-14
