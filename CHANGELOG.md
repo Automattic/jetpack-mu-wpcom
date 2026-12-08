@@ -81,6 +81,7 @@ This is an alpha version! The changes listed here are not final.
 - Backup: Send My Jetpack's Backup upgrade on WoA sites to the WordPress.com plans page, starting at Business.
 - Comments: Update the Discussion setting that turns the comment form on to name Jetpack Comments.
 - Dashboard: Track widget moves as their own event, record when Screen Options closes, and count clicks in widget menus and popups.
+- Expiry notices: Refresh the My Jetpack plan notice as soon as the expiry banner is dismissed.
 - Expiry notices: Show the plan expiry notice's content, timing and CTAs in My Jetpack's own plan expiry notice.
 - Feature Flags: Show on the Tools > Feature Flags screen when code changed a flag's effective value, and fix the effective value of all-digit flag names.
 - Global Styles: Rename "premium styles" to "site styles" in the notices, admin bar and launchpad copy.
