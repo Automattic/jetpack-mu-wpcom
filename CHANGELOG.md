@@ -43,7 +43,6 @@ This is an alpha version! The changes listed here are not final.
 - My Jetpack: Add Stats to the tools list on WordPress.com Simple sites, and describe Traffic as Google Analytics and site verification.
 - PayPal: Send product images through the platform proxy as a multipart upload, and let it delete one.
 - Plugins: Add a Discover tab to the Add Plugins screen, laid out like the WordPress.com plugin browser. The Marketplace tab is renamed Premium, and sites whose plan can't install plugins see an upgrade banner on every tab.
-- Plugins: Show an "installed successfully" notice with an Activate Plugin button after a plugin is uploaded through WordPress.com.
 - Plugins: Show the WordPress.com team's favorite plugins at the top of the Featured tab on Add Plugins.
 - Premium Analytics: Limit the Stats Settings tab on Simple to the admin bar setting.
 - Premium Analytics: Register the VideoPress video page on sites whose plan includes VideoPress.
