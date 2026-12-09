@@ -11,6 +11,7 @@ This is an alpha version! The changes listed here are not final.
 
 ### Security
 - Launchpad: Reject requests to the Launchpad endpoint that include keys it does not declare, instead of saving them as site options.
+- Random Redirect: Only redirect to post types that visitors can browse and search.
 - Verbum: Escape comment form settings synced from Jetpack sites.
 - Verbum: Remove Facebook sign-in so the auth endpoint no longer returns Facebook profile data from a cookie.
 
