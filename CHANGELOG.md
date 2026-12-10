@@ -171,6 +171,7 @@ This is an alpha version! The changes listed here are not final.
 - Media: Let the Audio and Podcast Episode blocks upload .m4a files on sites that allow them.
 - Monetize: Load the Monetize page in WordPress.com API requests on sites that have its feature flag on, so Calypso links to it.
 - My Jetpack: Open the site's Backup page from the Backup card on plans without self-serve backups, not Jetpack Cloud.
+- Plugins: Count Install Now clicks on a Simple site's Discover tab as installs.
 - Plugins: Show Marketplace matches for Add Plugins searches of more than one word.
 - Plugins: Show Marketplace prices on Add Plugins in the viewer's currency, as Calypso does, instead of the first viewer's or the server's.
 - Plugins: Stop the Marketplace tab from rechecking plugin updates once per installed product, which could time out the Add Plugins screen.
