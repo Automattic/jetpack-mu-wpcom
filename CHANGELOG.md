@@ -39,6 +39,7 @@ This is an alpha version! The changes listed here are not final.
 - Enable the WebMCP origin trial in the WordPress.com post and site editors.
 - Error reporting: Add a filter so an admin screen that reports its own JavaScript errors can stand the wp-admin handler down.
 - Load the Monetize page on WordPress.com Simple sites, link Jetpack › Monetize to it where it loads, and send its upgrade links to the WordPress.com plans that include ads.
+- Marketplace: Show the WooCommerce extensions a plan includes as included, with an Install button.
 - Media: Keep the AI marker in images after they are edited.
 - My Jetpack (Simple): Add an intro banner that explains Jetpack and links admins to the plans page.
 - My Jetpack: Add Stats to the tools list on WordPress.com Simple sites, and describe Traffic as Google Analytics and site verification.
@@ -169,6 +170,7 @@ This is an alpha version! The changes listed here are not final.
 - Jetpack Settings: Send the Google Analytics upgrade to the WordPress.com plans that include it.
 - Launch celebration: Land Reading settings launches on the Dashboard, offer a domain to paid sites without one, and show the celebration on AI-built sites before Site Setup opens.
 - Launch site: Hide the Launch site button while a migration into the site is in progress.
+- Marketplace: Do not report an update for a Marketplace plugin that is not installed.
 - Media: Let the Audio and Podcast Episode blocks upload .m4a files on sites that allow them.
 - Monetize: Load the Monetize page in WordPress.com API requests on sites that have its feature flag on, so Calypso links to it.
 - My Jetpack: Open the site's Backup page from the Backup card on plans without self-serve backups, not Jetpack Cloud.
