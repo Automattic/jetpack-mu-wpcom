@@ -101,6 +101,7 @@ This is an alpha version! The changes listed here are not final.
 - My Jetpack: On Atomic sites, send the VideoPress and Forms upgrades to WordPress.com's plan upgrade flow, showing only the plans that include them.
 - My Jetpack: On Atomic staging and fully managed agency sites, which can't buy a plan, offer no upgrade instead of WordPress.com's plan upgrade flow.
 - My Jetpack: On WoA, send the plan purchase link to WordPress.com's plan upgrade flow, hiding it where there is no plan to upgrade to, and the plan manage link to the site's WordPress.com purchases, hiding both on staging and agency-managed sites.
+- My Jetpack: Stop offering a Jetpack CRM upgrade on WordPress.com, where no plan includes it.
 - My Jetpack: Tag upgrades sent to WordPress.com plans with the source the caller names, so purchases can be attributed.
 - PayPal Payment Buttons: Forward the partner attribution code the site sends on merchant lookups and payment button calls made on its behalf.
 - Plugins: Keep the plugin that exactly matches a search first in Add Plugins results, and rank Marketplace matches by how closely their names match.
