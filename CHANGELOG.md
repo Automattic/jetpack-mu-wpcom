@@ -154,6 +154,7 @@ This is an alpha version! The changes listed here are not final.
 - Block editor: Prevent the editor from crashing on browsers without Array.prototype.toSorted(), such as Chrome before 110, Safari before 16 and Firefox before 115.
 - Blog Posts block: Fix posts not loading in the editor.
 - Coming Soon: Keep a site preview link working after the first page when the site is shown in an iframe on another site.
+- Coming Soon: Keep the debug bar's styles, so it no longer prints unstyled over the page.
 - Coming Soon: Stop the site's theme and plugin styles from restyling the Coming Soon page.
 - Comments: Keep headings in P2 comments edited through the REST API.
 - Comments: Keep P2 blocks in comment notification emails.
