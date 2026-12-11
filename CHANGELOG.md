@@ -13,6 +13,7 @@ This is an alpha version! The changes listed here are not final.
 - Plugins: Show a premium plugin's price and a Purchase button in its details modal on Add Plugins.
 
 ### Changed
+- AI Launchpad: Ask for confirmation before a URL turns Site Setup on or off, or resets it.
 - Handle non-array returns from `WP_REST_Request::get_json_params()`.
 
 ### Removed
