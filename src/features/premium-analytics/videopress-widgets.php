@@ -61,7 +61,7 @@ function wpcom_premium_analytics_seed_videopress_default_layout( $layout, $secti
 /**
  * Register the video single-report page on a site whose plan includes VideoPress.
  *
- * @since 6.12.0-alpha
+ * @since 6.12.0
  *
  * @param \Automattic\Jetpack\PremiumAnalytics\Single_Report_Page_Registry $registry The registry being hydrated.
  * @return void
