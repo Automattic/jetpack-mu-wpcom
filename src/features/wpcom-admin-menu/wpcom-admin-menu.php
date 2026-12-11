@@ -51,7 +51,7 @@ const WPCOM_MY_JETPACK_ALL_ATOMIC_PLANS_FLAG = 'wpcom-my-jetpack-all-atomic-plan
 /**
  * Registers the feature flag for My Jetpack on Atomic Personal and Premium plans as this file loads.
  *
- * @since 6.12.0-alpha
+ * @since 6.12.0
  *
  * @return void
  */
