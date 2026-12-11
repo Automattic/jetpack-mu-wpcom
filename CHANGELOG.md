@@ -16,6 +16,7 @@ This is an alpha version! The changes listed here are not final.
 - Admin bar: Remove the "Free domain" upsell chip experiment, and show the free-to-paid and monthly-to-annual sidebar notices to everyone again.
 
 ### Fixed
+- Coming Soon: keep a shared site open on the pages its share link leads to, when the browser does not send the share cookie.
 - Plugins: Show the site setup progress after buying a premium plugin on a Simple site with a paid plan.
 - Proposals: Leave the Jetpack Sync post type settings alone on WordPress.com.
 
