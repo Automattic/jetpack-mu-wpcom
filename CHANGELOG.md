@@ -12,6 +12,9 @@ This is an alpha version! The changes listed here are not final.
 ### Added
 - Plugins: Show a premium plugin's price and a Purchase button in its details modal on Add Plugins.
 
+### Changed
+- Handle non-array returns from `WP_REST_Request::get_json_params()`.
+
 ### Removed
 - Admin bar: Remove the "Free domain" upsell chip experiment, and show the free-to-paid and monthly-to-annual sidebar notices to everyone again.
 
