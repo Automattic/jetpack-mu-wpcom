@@ -12,6 +12,9 @@ This is an alpha version! The changes listed here are not final.
 ### Removed
 - Admin bar: Remove the "Free domain" upsell chip experiment, and show the free-to-paid and monthly-to-annual sidebar notices to everyone again.
 
+### Fixed
+- Proposals: Leave the Jetpack Sync post type settings alone on WordPress.com.
+
 ## [6.12.0] - 2026-12-11
 ### Security
 - Launchpad: Reject requests to the Launchpad endpoint that include keys it does not declare, instead of saving them as site options. [#55603]
