@@ -10,6 +10,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 This is an alpha version! The changes listed here are not final.
 
 ### Security
+- Write: Keep text that looks like HTML as plain text, save nested container blocks separately, and drop unsupported video embeds when saving a post.
 - Write: Prevent malformed post markup from triggering editor actions.
 
 ### Added
