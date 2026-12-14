@@ -8,6 +8,10 @@
  * @package jetpack_mu_wpcom
  */
 
+if ( ! defined( 'ABSPATH' ) ) {
+	exit;
+}
+
 return array(
 	'version' => '6.13.0-alpha',
 	'build_url' => plugin_dir_url( __FILE__ ),

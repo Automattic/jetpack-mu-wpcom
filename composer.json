@@ -9,11 +9,11 @@
 	"require": {
 		"php": ">=8.1",
 		"automattic/block-delimiter": "^0.4.4",
-		"automattic/jetpack-agents-manager": "^0.12.15",
-		"automattic/jetpack-assets": "^5.0.25",
+		"automattic/jetpack-agents-manager": "^0.12.16-alpha",
+		"automattic/jetpack-assets": "^5.0.26-alpha",
 		"automattic/jetpack-blocks": "^4.0.2",
 		"automattic/jetpack-classic-theme-helper": "^0.15.17-alpha",
-		"automattic/jetpack-comments": "^0.9.6",
+		"automattic/jetpack-comments": "^0.9.7-alpha",
 		"automattic/jetpack-compat": "^5.0.1",
 		"automattic/jetpack-connection": "^9.22.0-alpha",
 		"automattic/jetpack-constants": "^4.0.1",
@@ -23,22 +23,22 @@
 		"automattic/jetpack-help-center": "^0.5.1-alpha",
 		"automattic/jetpack-masterbar": "^0.30.9-alpha",
 		"automattic/jetpack-redirect": "^4.0.1",
-		"automattic/jetpack-rtc": "^0.2.1",
+		"automattic/jetpack-rtc": "^0.2.2-alpha",
 		"automattic/jetpack-stats-admin": "^0.43.0-alpha",
 		"automattic/jetpack-status": "^7.1.4-alpha",
 		"automattic/jetpack-wp-abilities": "^0.3.2",
-		"automattic/jetpack-wp-build-polyfills": "^0.8.3",
+		"automattic/jetpack-wp-build-polyfills": "^0.8.4-alpha",
 		"automattic/scheduled-updates": "^0.15.1",
 		"scssphp/scssphp": "2.1.0",
 		"symfony/filesystem": "^6.0.0",
-		"automattic/jetpack-explat": "^0.6.9"
+		"automattic/jetpack-explat": "^0.6.10-alpha"
 	},
 	"require-dev": {
 		"yoast/phpunit-polyfills": "^4.0.0",
 		"automattic/jetpack-podcast": "^2.3.3-alpha",
 		"brain/monkey": "^2.6.2",
 		"automattic/phpunit-select-config": "^1.0.12",
-		"automattic/jetpack-monetize": "^0.5.1"
+		"automattic/jetpack-monetize": "^0.5.2-alpha"
 	},
 	"suggest": {
 		"automattic/jetpack-autoloader": "Allow for better interoperability with other plugins that use this package."

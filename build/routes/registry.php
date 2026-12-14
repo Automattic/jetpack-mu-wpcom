@@ -6,6 +6,10 @@
  * @package jetpack_mu_wpcom
  */
 
+if ( ! defined( 'ABSPATH' ) ) {
+	exit;
+}
+
 return array(
 	array(
 		'name'        => 'site-setup',

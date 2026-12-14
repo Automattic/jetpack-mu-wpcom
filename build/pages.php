@@ -6,6 +6,10 @@
  * @package jetpack_mu_wpcom
  */
 
+if ( ! defined( 'ABSPATH' ) ) {
+	exit;
+}
+
 foreach ( [
 	__DIR__ . '/pages/site-setup/page.php',
 	__DIR__ . '/pages/site-setup/page-wp-admin.php',

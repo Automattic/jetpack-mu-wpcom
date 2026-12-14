@@ -16,6 +16,7 @@ This is an alpha version! The changes listed here are not final.
 - AI Launchpad: Ask for confirmation before a URL turns Site Setup on or off, or resets it.
 - Handle non-array returns from `WP_REST_Request::get_json_params()`.
 - Plugins: Bring the Add Plugins upgrade banner back to the tab it was clicked on, and let WordPress.com send it straight to checkout with the Personal plan instead.
+- Update package dependencies.
 
 ### Removed
 - Admin bar: Remove the "Free domain" upsell chip experiment, and show the free-to-paid and monthly-to-annual sidebar notices to everyone again.
