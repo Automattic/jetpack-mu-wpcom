@@ -9,6 +9,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 This is an alpha version! The changes listed here are not final.
 
+### Security
+- Write: Prevent malformed post markup from triggering editor actions.
+
 ### Added
 - Plugins: Show a premium plugin's price and a Purchase button in its details modal on Add Plugins.
 
