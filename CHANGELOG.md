@@ -15,6 +15,7 @@ This is an alpha version! The changes listed here are not final.
 
 ### Added
 - Plugins: Show a premium plugin's price and a Purchase button in its details modal on Add Plugins.
+- View tokens: Let the WordPress.com apps show a site that is still Coming Soon in a frame, with a short-lived token from WordPress.com.
 
 ### Changed
 - AI Launchpad: Ask for confirmation before a URL turns Site Setup on or off, or resets it.
