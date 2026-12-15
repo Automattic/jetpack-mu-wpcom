@@ -14,6 +14,7 @@ This is an alpha version! The changes listed here are not final.
 - Write: Prevent malformed post markup from triggering editor actions.
 
 ### Added
+- Dashboard: Show a domain owner a notice when a domain's contact email still needs ICANN verification.
 - Plugins: Show a premium plugin's price and a Purchase button in its details modal on Add Plugins.
 - Users: Label the user who purchased the site's plan as "Plan Owner" in the Users list.
 - View tokens: Let the WordPress.com apps show a site that is still Coming Soon in a frame, with a short-lived token from WordPress.com.
