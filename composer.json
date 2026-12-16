@@ -9,7 +9,7 @@
 	"require": {
 		"php": ">=8.1",
 		"automattic/block-delimiter": "^0.4.4",
-		"automattic/jetpack-agents-manager": "^0.12.16-alpha",
+		"automattic/jetpack-agents-manager": "^0.13.0-alpha",
 		"automattic/jetpack-assets": "^5.0.26-alpha",
 		"automattic/jetpack-blocks": "^4.0.2",
 		"automattic/jetpack-classic-theme-helper": "^0.15.17-alpha",
