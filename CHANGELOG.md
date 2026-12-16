@@ -32,6 +32,7 @@ This is an alpha version! The changes listed here are not final.
 
 ### Fixed
 - Coming Soon: keep a shared site open on the pages its share link leads to, when the browser does not send the share cookie.
+- Google Analytics: Stop leaving a "missing the tracking ID" comment in the page source after Google Analytics is turned off.
 - Plugins: Show the site setup progress after buying a premium plugin on a Simple site with a paid plan.
 - Proposals: Leave the Jetpack Sync post type settings alone on WordPress.com.
 
