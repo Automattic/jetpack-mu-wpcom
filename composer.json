@@ -36,7 +36,7 @@
 	},
 	"require-dev": {
 		"yoast/phpunit-polyfills": "^4.0.0",
-		"automattic/jetpack-podcast": "^2.3.3",
+		"automattic/jetpack-podcast": "^2.4.0-alpha",
 		"brain/monkey": "^2.6.2",
 		"automattic/phpunit-select-config": "^1.0.12",
 		"automattic/jetpack-monetize": "^0.5.2"
