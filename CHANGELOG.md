@@ -10,6 +10,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 This is an alpha version! The changes listed here are not final.
 
 ### Security
+- Google Analytics: Only send purchase tracking from the order-received page when the visitor has the order's key, and is logged in as the customer for account orders.
+- Locked Mode: Stop users from editing or deleting existing posts, pages and categories, or removing users, while Locked Mode is on.
 - Write: Keep text that looks like HTML as plain text, save nested container blocks separately, and drop unsupported video embeds when saving a post.
 - Write: Prevent malformed post markup from triggering editor actions.
 
@@ -34,10 +36,12 @@ This is an alpha version! The changes listed here are not final.
 
 ### Fixed
 - Coming Soon: keep a shared site open on the pages its share link leads to, when the browser does not send the share cookie.
+- Custom CSS: Apply a private site's visibility settings to its linked stylesheet.
 - Google Analytics: Stop leaving a "missing the tracking ID" comment in the page source after Google Analytics is turned off.
 - PayPal Payment Buttons: Skip the kill switch check on sites where the new editor is off.
 - Plugins: Show the site setup progress after buying a premium plugin on a Simple site with a paid plan.
 - Proposals: Leave the Jetpack Sync post type settings alone on WordPress.com.
+- Site Editor: Make the back button open the default dashboard page when the address of the page to return to is not valid.
 
 ## [6.12.0] - 2026-12-11
 ### Security
