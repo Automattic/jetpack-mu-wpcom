@@ -27,6 +27,7 @@ This is an alpha version! The changes listed here are not final.
 - AI Launchpad: Don't mark older sites' launch task as done when the no-guidance cutoff changes.
 - AI Launchpad: From 22 December 2026, open the wizard on the "Guide me" or "Build with AI" choice for every English-language administrator of a Free site, when the experiment ends.
 - Handle non-array returns from `WP_REST_Request::get_json_params()`.
+- Newspack Blocks: Update from 4.35.0 to 4.38.1.
 - Plugins: Bring the Add Plugins upgrade banner back to the tab it was clicked on, and let WordPress.com send it straight to checkout with the Personal plan instead.
 - Themes: Show the Marketplace tab on the Add Themes screen of every WordPress.com site.
 - Update package dependencies.
