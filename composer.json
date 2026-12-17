@@ -15,7 +15,7 @@
 		"automattic/jetpack-classic-theme-helper": "^0.15.18",
 		"automattic/jetpack-comments": "^0.9.8",
 		"automattic/jetpack-compat": "^5.0.1",
-		"automattic/jetpack-connection": "^9.23.0",
+		"automattic/jetpack-connection": "^9.23.1",
 		"automattic/jetpack-constants": "^4.0.1",
 		"automattic/jetpack-device-detection": "^4.0.1",
 		"automattic/jetpack-feature-flags": "^0.2.1",
@@ -39,7 +39,7 @@
 		"automattic/jetpack-podcast": "^2.4.0-alpha",
 		"brain/monkey": "^2.6.2",
 		"automattic/phpunit-select-config": "^1.0.12",
-		"automattic/jetpack-monetize": "^0.5.2"
+		"automattic/jetpack-monetize": "^0.5.3-alpha"
 	},
 	"suggest": {
 		"automattic/jetpack-autoloader": "Allow for better interoperability with other plugins that use this package."
