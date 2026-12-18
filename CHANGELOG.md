@@ -23,6 +23,7 @@ This is an alpha version! The changes listed here are not final.
 - View tokens: Let the WordPress.com apps show a site that is still Coming Soon in a frame, with a short-lived token from WordPress.com.
 
 ### Changed
+- Add more info to error reporting.
 - AI Launchpad: Ask for confirmation before a URL turns Site Setup on or off, or resets it.
 - AI Launchpad: Don't mark older sites' launch task as done when the no-guidance cutoff changes.
 - AI Launchpad: From 22 December 2026, open the wizard on the "Guide me" or "Build with AI" choice for every English-language administrator of a Free site, when the experiment ends.
