@@ -13,7 +13,7 @@
 		"automattic/jetpack-assets": "^5.0.26",
 		"automattic/jetpack-blocks": "^4.0.2",
 		"automattic/jetpack-classic-theme-helper": "^0.15.19-alpha",
-		"automattic/jetpack-comments": "^0.9.8",
+		"automattic/jetpack-comments": "^0.9.9-alpha",
 		"automattic/jetpack-compat": "^5.0.1",
 		"automattic/jetpack-connection": "^9.24.0-alpha",
 		"automattic/jetpack-constants": "^4.0.1",
