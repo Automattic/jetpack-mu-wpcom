@@ -45,6 +45,7 @@ This is an alpha version! The changes listed here are not final.
 - PayPal Payment Buttons: Skip the kill switch check on sites where the new editor is off.
 - Plugins: Show the site setup progress after buying a premium plugin on a Simple site with a paid plan.
 - Proposals: Leave the Jetpack Sync post type settings alone on WordPress.com.
+- Proposals: Refuse a slug another post already uses, instead of applying it with a number added.
 - Site Editor: Make the back button open the default dashboard page when the address of the page to return to is not valid.
 
 ## [6.12.0] - 2026-12-11
