@@ -2,5 +2,5 @@
 	'dependencies' => array(
 		
 	),
-	'version' => 'db573bd5cb4d2f2f3e28'
+	'version' => '269d8258ae57c4da4869'
 );

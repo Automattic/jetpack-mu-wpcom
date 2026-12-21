@@ -32,6 +32,7 @@ This is an alpha version! The changes listed here are not final.
 - My Jetpack: In a feature's details, list only what every WordPress.com plan that includes the feature gives, and nothing for Search, which those plans include only as Classic Search. Describe Backup without promising real-time backups or one-click restores.
 - Newspack Blocks: Update from 4.35.0 to 4.38.1.
 - Plugins: Bring the Add Plugins upgrade banner back to the tab it was clicked on, and let WordPress.com send it straight to checkout with the Personal plan instead.
+- Themes: record which Add Themes tab a theme purchase click came from.
 - Themes: Show the Marketplace tab on the Add Themes screen of every WordPress.com site.
 - Update package dependencies.
 
