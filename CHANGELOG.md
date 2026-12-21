@@ -16,6 +16,7 @@ This is an alpha version! The changes listed here are not final.
 - Write: Prevent malformed post markup from triggering editor actions.
 
 ### Added
+- Agents Manager: Add an experiment, off by default, that shows the AI chat on non-editor wp-admin screens of sites with the WordPress Agent on.
 - Dashboard: Show a domain owner a notice when a domain's contact email still needs ICANN verification.
 - PayPal Payment Buttons: Add a percentage rollout of the new editor on WordPress.com, set to 0%, with a kill switch.
 - Plugins: Show a premium plugin's price and a Purchase button in its details modal on Add Plugins.
