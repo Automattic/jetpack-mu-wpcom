@@ -2,5 +2,5 @@
 	'dependencies' => array(
 		'wp-api-fetch'
 	),
-	'version' => '5f9cba8300573fec4854'
+	'version' => 'e0ae9a723f9e3b390a53'
 );

@@ -6,14 +6,14 @@
 				'import' => 'dynamic'
 			)
 		),
-		'version' => '96b5bfd4d3a24dfad8be',
+		'version' => 'a4194ff75f468237ac06',
 		'type' => 'module'
 	),
 	'codemirror/codemirror.js' => array(
 		'dependencies' => array(
 			
 		),
-		'version' => '330bdb2f99f6e3d21d7c',
+		'version' => '170e68e124888e631ba0',
 		'type' => 'module'
 	),
 	'site-additional-css/site-additional-css.js' => array(
@@ -23,7 +23,7 @@
 				'import' => 'dynamic'
 			)
 		),
-		'version' => '52f7d2f9e7e3f5f6ebff',
+		'version' => 'fbaf1e08e0155cb5b6cb',
 		'type' => 'module'
 	),
 	'wpcom-blocks-code-block-front/wpcom-blocks-code-block-front.js' => array(
@@ -37,7 +37,7 @@
 		'dependencies' => array(
 			'wp-polyfill'
 		),
-		'version' => '3776fb2d337d1e3044d5',
+		'version' => '14db72759c0746a42b89',
 		'type' => 'module'
 	),
 	'wpcom-blocks-code-worker/wpcom-blocks-code-worker.js' => array(
