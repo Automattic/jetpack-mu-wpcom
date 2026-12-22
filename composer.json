@@ -1,55 +1,79 @@
 {
 	"name": "automattic/jetpack-mu-wpcom",
 	"description": "Enhances your site with features powered by WordPress.com",
-	"type": "jetpack-library",
 	"license": "GPL-2.0-or-later",
+	"type": "jetpack-library",
 	"_comment": [
 		"Dependency on symfony/filesystem is so scssphp/scssphp doesn't bring in 7.x which requires PHP 8.2."
 	],
 	"require": {
 		"php": ">=8.1",
-		"automattic/block-delimiter": "^0.4.4",
-		"automattic/jetpack-agents-manager": "^0.13.1",
-		"automattic/jetpack-assets": "^5.0.27",
-		"automattic/jetpack-blocks": "^4.0.2",
-		"automattic/jetpack-classic-theme-helper": "^0.15.19",
-		"automattic/jetpack-comments": "^0.9.9",
-		"automattic/jetpack-compat": "^5.0.1",
-		"automattic/jetpack-connection": "^9.24.0",
-		"automattic/jetpack-constants": "^4.0.1",
-		"automattic/jetpack-device-detection": "^4.0.1",
-		"automattic/jetpack-feature-flags": "^0.2.1",
+		"automattic/block-delimiter": "^0.4.5-alpha",
+		"automattic/jetpack-agents-manager": "^0.13.2-alpha",
+		"automattic/jetpack-assets": "^5.0.28-alpha",
+		"automattic/jetpack-blocks": "^4.0.3-alpha",
+		"automattic/jetpack-classic-theme-helper": "^0.15.20-alpha",
+		"automattic/jetpack-comments": "^0.9.10-alpha",
+		"automattic/jetpack-compat": "^5.0.2-alpha",
+		"automattic/jetpack-connection": "^9.24.1-alpha",
+		"automattic/jetpack-constants": "^4.0.2-alpha",
+		"automattic/jetpack-device-detection": "^4.0.2-alpha",
+		"automattic/jetpack-explat": "^0.6.12-alpha",
+		"automattic/jetpack-feature-flags": "^0.2.2-alpha",
 		"automattic/jetpack-google-analytics": "^0.5.1-alpha",
 		"automattic/jetpack-help-center": "^0.5.1-alpha",
-		"automattic/jetpack-jwt": "^0.3.2",
-		"automattic/jetpack-masterbar": "^0.30.10",
-		"automattic/jetpack-redirect": "^4.0.1",
+		"automattic/jetpack-jwt": "^0.3.3-alpha",
+		"automattic/jetpack-masterbar": "^0.30.11-alpha",
+		"automattic/jetpack-redirect": "^4.0.2-alpha",
 		"automattic/jetpack-rtc": "^0.2.2-alpha",
 		"automattic/jetpack-stats-admin": "^0.43.3-alpha",
-		"automattic/jetpack-status": "^7.1.4",
-		"automattic/jetpack-wp-abilities": "^0.3.2",
-		"automattic/jetpack-wp-build-polyfills": "^0.8.5",
+		"automattic/jetpack-status": "^7.1.5-alpha",
+		"automattic/jetpack-wp-abilities": "^0.3.3-alpha",
+		"automattic/jetpack-wp-build-polyfills": "^0.8.6-alpha",
 		"automattic/scheduled-updates": "^0.15.2-alpha",
 		"scssphp/scssphp": "2.1.0",
-		"symfony/filesystem": "^6.0.0",
-		"automattic/jetpack-explat": "^0.6.11"
+		"symfony/filesystem": "^6.0.0"
 	},
 	"require-dev": {
-		"yoast/phpunit-polyfills": "^4.0.0",
-		"automattic/jetpack-podcast": "^2.4.0",
+		"automattic/jetpack-monetize": "^0.5.4-alpha",
+		"automattic/jetpack-podcast": "^2.4.1-alpha",
+		"automattic/phpunit-select-config": "^1.0.13-alpha",
 		"brain/monkey": "^2.6.2",
-		"automattic/phpunit-select-config": "^1.0.12",
-		"automattic/jetpack-monetize": "^0.5.3"
+		"yoast/phpunit-polyfills": "^4.0.0"
 	},
 	"suggest": {
 		"automattic/jetpack-autoloader": "Allow for better interoperability with other plugins that use this package."
 	},
+	"minimum-stability": "dev",
+	"prefer-stable": true,
 	"autoload": {
 		"classmap": [
 			"src/"
 		]
 	},
+	"extra": {
+		"branch-alias": {
+			"dev-trunk": "6.13.x-dev"
+		},
+		"changelogger": {
+			"link-template": "https://github.com/Automattic/jetpack-mu-wpcom/compare/v${old}...v${new}"
+		},
+		"dependencies": {
+			"test-only": [
+				"packages/premium-analytics",
+				"packages/ads",
+				"packages/videopress"
+			]
+		},
+		"mirror-repo": "Automattic/jetpack-mu-wpcom",
+		"textdomain": "jetpack-mu-wpcom",
+		"version-constants": {
+			"::PACKAGE_VERSION": "src/class-jetpack-mu-wpcom.php"
+		}
+	},
 	"scripts": {
+		"build-development": "pnpm run build-js",
+		"build-production": "pnpm run build-production-js",
 		"phpunit": [
 			"phpunit-select-config phpunit.#.xml.dist --colors=always"
 		],
@@ -66,33 +90,9 @@
 			"php -dpcov.directory=. ./vendor/bin/phpunit-select-config phpunit.#.xml.dist --coverage-php \"$COVERAGE_DIR/php.cov\"",
 			"php -dpcov.directory=. ./vendor/bin/phpunit-select-config phpunit-sqlite.#.xml.dist --coverage-php \"$COVERAGE_DIR/php-sqlite.cov\""
 		],
-		"build-production": "pnpm run build-production-js",
-		"build-development": "pnpm run build-js",
 		"watch": [
 			"Composer\\Config::disableProcessTimeout",
 			"pnpm run watch"
 		]
-	},
-	"minimum-stability": "dev",
-	"prefer-stable": true,
-	"extra": {
-		"mirror-repo": "Automattic/jetpack-mu-wpcom",
-		"changelogger": {
-			"link-template": "https://github.com/Automattic/jetpack-mu-wpcom/compare/v${old}...v${new}"
-		},
-		"branch-alias": {
-			"dev-trunk": "6.13.x-dev"
-		},
-		"textdomain": "jetpack-mu-wpcom",
-		"version-constants": {
-			"::PACKAGE_VERSION": "src/class-jetpack-mu-wpcom.php"
-		},
-		"dependencies": {
-			"test-only": [
-				"packages/premium-analytics",
-				"packages/ads",
-				"packages/videopress"
-			]
-		}
 	}
 }
