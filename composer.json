@@ -15,7 +15,7 @@
 		"automattic/jetpack-classic-theme-helper": "^0.15.20-alpha",
 		"automattic/jetpack-comments": "^0.9.10-alpha",
 		"automattic/jetpack-compat": "^5.0.2-alpha",
-		"automattic/jetpack-connection": "^9.24.1-alpha",
+		"automattic/jetpack-connection": "^9.25.0-alpha",
 		"automattic/jetpack-constants": "^4.0.2-alpha",
 		"automattic/jetpack-device-detection": "^4.0.2-alpha",
 		"automattic/jetpack-explat": "^0.6.12-alpha",
