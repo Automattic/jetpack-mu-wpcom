@@ -33,6 +33,7 @@ This is an alpha version! The changes listed here are not final.
 - My Jetpack: Say that real-time backups and restores come with the Business and Commerce plans.
 - Newspack Blocks: Update from 4.35.0 to 4.38.1.
 - Plugins: Bring the Add Plugins upgrade banner back to the tab it was clicked on, and let WordPress.com send it straight to checkout with the Personal plan instead.
+- Protect: Show the Protect page on Atomic Personal and Premium plans once My Jetpack is turned on there, instead of only an upgrade prompt.
 - Themes: record which Add Themes tab a theme purchase click came from.
 - Themes: Show the Marketplace tab on the Add Themes screen of every WordPress.com site.
 - Update package dependencies.
