@@ -36,6 +36,7 @@ This is an alpha version! The changes listed here are not final.
 - Newspack Blocks: Update from 4.35.0 to 4.38.1.
 - Plugins: Bring the Add Plugins upgrade banner back to the tab it was clicked on, and let WordPress.com send it straight to checkout with the Personal plan instead.
 - Plugins: Make Plugins a plain link to Add Plugins on sites where Add Plugin would be its only menu item.
+- Plugins: Make the premium plugin cards on Add Plugins shorter, with a smaller Marketplace label and one line that links to the extra plugins they come with.
 - Plugins: Remove the Marketplace menu item and show Add Plugin on every site, whatever its admin interface.
 - Protect: Show the Protect page on Atomic Personal and Premium plans once My Jetpack is turned on there, instead of only an upgrade prompt.
 - Themes: record which Add Themes tab a theme purchase click came from.
