@@ -51,6 +51,7 @@ This is an alpha version! The changes listed here are not final.
 - Coming Soon: keep a shared site open on the pages its share link leads to, when the browser does not send the share cookie.
 - Custom CSS: Apply a private site's visibility settings to its linked stylesheet.
 - Google Analytics: Stop leaving a "missing the tracking ID" comment in the page source after Google Analytics is turned off.
+- My Jetpack: Stop listing stats and firewall features that WordPress.com plans do not include.
 - PayPal Payment Buttons: Skip the kill switch check on sites where the new editor is off.
 - Plugins: Show the site setup progress after buying a premium plugin on a Simple site with a paid plan.
 - Proposals: Leave the Jetpack Sync post type settings alone on WordPress.com.
