@@ -50,6 +50,7 @@ This is an alpha version! The changes listed here are not final.
 
 ### Removed
 - Admin bar: Remove the "Free domain" upsell chip experiment, and show the free-to-paid and monthly-to-annual sidebar notices to everyone again.
+- Remove obsolete guards and fallbacks.
 
 ### Fixed
 - Coming Soon: keep a shared site open on the pages its share link leads to, when the browser does not send the share cookie.
