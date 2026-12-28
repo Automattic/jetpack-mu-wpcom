@@ -37,6 +37,7 @@ This is an alpha version! The changes listed here are not final.
 - My Jetpack: In a feature's details, list only what every WordPress.com plan that includes the feature gives, and nothing for Search, which those plans include only as Classic Search. Describe Backup without promising real-time backups or one-click restores.
 - My Jetpack: On Atomic sites, send the Social upgrade to the WordPress.com plans that include Social's paid features.
 - My Jetpack: Say that real-time backups and restores come with the Business and Commerce plans.
+- My Jetpack: Send the Search upgrade to WordPress.com's checkout instead of Jetpack's pricing page.
 - Newspack Blocks: Update from 4.35.0 to 4.38.1.
 - Plugins: Bring the Add Plugins upgrade banner back to the tab it was clicked on, and let WordPress.com send it straight to checkout with the Personal plan instead.
 - Plugins: Make Plugins a plain link to Add Plugins on sites where Add Plugin would be its only menu item.
