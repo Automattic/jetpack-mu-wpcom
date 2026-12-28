@@ -24,6 +24,7 @@ This is an alpha version! The changes listed here are not final.
 - Site Setup: Offer the WordPress Agent to Free sites in the discovery experiment.
 - Users: Label the user who purchased the site's plan as "Plan Owner" in the Users list.
 - View tokens: Let the WordPress.com apps show a site that is still Coming Soon in a frame, with a short-lived token from WordPress.com.
+- WordPress Agent: Show Free sites in the discovery experiment an "AI Editor" item under Appearance.
 - WordPress Agent: Show Free sites in the discovery experiment the agent's button and a teaser panel in the block editor.
 
 ### Changed

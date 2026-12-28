@@ -115,6 +115,25 @@ function jetpack_mu_wpcom_register_site_setup_wp_admin_page_routes() {
 }
 add_action( 'site-setup-wp-admin_init', 'jetpack_mu_wpcom_register_site_setup_wp_admin_page_routes' );
 
+// Page-specific route registration functions for wpcom-agent-teaser-ai-editor
+/**
+ * Register routes for wpcom-agent-teaser-ai-editor page (full-page mode).
+ */
+function jetpack_mu_wpcom_register_wpcom_agent_teaser_ai_editor_page_routes() {
+	global $jetpack_mu_wpcom_wpcom_agent_teaser_ai_editor_routes_data;
+	jetpack_mu_wpcom_register_page_routes( $jetpack_mu_wpcom_wpcom_agent_teaser_ai_editor_routes_data, 'jetpack_mu_wpcom_register_wpcom_agent_teaser_ai_editor_route' );
+}
+add_action( 'wpcom-agent-teaser-ai-editor_init', 'jetpack_mu_wpcom_register_wpcom_agent_teaser_ai_editor_page_routes' );
+
+/**
+ * Register routes for wpcom-agent-teaser-ai-editor page (wp-admin mode).
+ */
+function jetpack_mu_wpcom_register_wpcom_agent_teaser_ai_editor_wp_admin_page_routes() {
+	global $jetpack_mu_wpcom_wpcom_agent_teaser_ai_editor_routes_data;
+	jetpack_mu_wpcom_register_page_routes( $jetpack_mu_wpcom_wpcom_agent_teaser_ai_editor_routes_data, 'jetpack_mu_wpcom_register_wpcom_agent_teaser_ai_editor_wp_admin_route' );
+}
+add_action( 'wpcom-agent-teaser-ai-editor-wp-admin_init', 'jetpack_mu_wpcom_register_wpcom_agent_teaser_ai_editor_wp_admin_page_routes' );
+
 // Page-specific route registration functions for wpcom-backup
 /**
  * Register routes for wpcom-backup page (full-page mode).

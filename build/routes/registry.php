@@ -19,6 +19,13 @@ return array(
 		'has_content' => true,
 	),
 	array(
+		'name'        => 'wpcom-agent-teaser-ai-editor',
+		'path'        => '/',
+		'page'        => 'wpcom-agent-teaser-ai-editor',
+		'has_route'   => false,
+		'has_content' => true,
+	),
+	array(
 		'name'        => 'wpcom-backup',
 		'path'        => '/',
 		'page'        => 'wpcom-backup',
