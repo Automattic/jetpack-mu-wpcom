@@ -14,6 +14,6 @@ __( "See the WordPress Agent in action", "jetpack-mu-wpcom" );
 __( "Pause video", "jetpack-mu-wpcom" );
 __( "Play video", "jetpack-mu-wpcom" );
 __( "Meet the WordPress Agent", "jetpack-mu-wpcom" );
-__( "An AI agent, built right into your site. Ask it to refine your copy, update your design, or handle day-to-day tasks.", "jetpack-mu-wpcom" );
+__( "An AI agent, built right into your site. Ask it to refine your copy, update your design, <span>or handle day-to-day tasks.</span>", "jetpack-mu-wpcom" );
 __( "Watch the full tour", "jetpack-mu-wpcom" );
 __( "Included in every paid plan, with a money-back guarantee.", "jetpack-mu-wpcom" );

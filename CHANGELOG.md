@@ -47,6 +47,7 @@ This is an alpha version! The changes listed here are not final.
 - Themes: record which Add Themes tab a theme purchase click came from.
 - Themes: Show the Marketplace tab on the Add Themes screen of every WordPress.com site.
 - Update package dependencies.
+- WordPress Agent teaser: Remove the border from the Site Setup banner and break the AI Editor page's description after "design,".
 
 ### Removed
 - Admin bar: Remove the "Free domain" upsell chip experiment, and show the free-to-paid and monthly-to-annual sidebar notices to everyone again.
