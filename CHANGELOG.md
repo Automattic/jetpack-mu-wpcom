@@ -56,6 +56,7 @@ This is an alpha version! The changes listed here are not final.
 - Google Analytics: Stop leaving a "missing the tracking ID" comment in the page source after Google Analytics is turned off.
 - Launchpad: Link the "Write a welcome message" task to the Welcome email message section in Newsletter settings.
 - My Jetpack: Stop listing stats and firewall features that WordPress.com plans do not include.
+- My Jetpack: Stop promising 1TB of video storage with a WordPress.com upgrade, and say which plans include VideoPress.
 - PayPal Payment Buttons: Skip the kill switch check on sites where the new editor is off.
 - Plugins: Show the site setup progress after buying a premium plugin on a Simple site with a paid plan.
 - Proposals: Leave the Jetpack Sync post type settings alone on WordPress.com.
