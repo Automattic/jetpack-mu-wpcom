@@ -17,6 +17,7 @@ This is an alpha version! The changes listed here are not final.
 
 ### Added
 - Agents Manager: Add an experiment, off by default, that shows the AI chat on non-editor wp-admin screens of sites with the WordPress Agent on.
+- Code block: Add a "Wrap text" setting.
 - Dashboard: Add a banner about gifting a WordPress.com site.
 - Dashboard: Show a domain owner a notice when a domain's contact email still needs ICANN verification.
 - PayPal Payment Buttons: Add a percentage rollout of the new editor on WordPress.com, set to 0%, with a kill switch.
@@ -54,6 +55,8 @@ This is an alpha version! The changes listed here are not final.
 - Remove obsolete guards and fallbacks.
 
 ### Fixed
+- Code block: Restore line wrapping for blocks created with the original Code block.
+- Code block: Show code left to right on right-to-left sites.
 - Coming Soon: keep a shared site open on the pages its share link leads to, when the browser does not send the share cookie.
 - Custom CSS: Apply a private site's visibility settings to its linked stylesheet.
 - Google Analytics: Stop leaving a "missing the tracking ID" comment in the page source after Google Analytics is turned off.

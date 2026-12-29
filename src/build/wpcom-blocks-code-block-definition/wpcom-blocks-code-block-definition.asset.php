@@ -11,5 +11,5 @@
 		'wp-i18n',
 		'wp-rich-text'
 	),
-	'version' => '28222f53187665d5fa96'
+	'version' => 'a21b47d65507dcb0889b'
 );
