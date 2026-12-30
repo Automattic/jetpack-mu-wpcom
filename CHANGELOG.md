@@ -45,6 +45,7 @@ This is an alpha version! The changes listed here are not final.
 - Plugins: Make Plugins a plain link to Add Plugins on sites where Add Plugin would be its only menu item.
 - Plugins: Make the premium plugin cards on Add Plugins shorter, with a smaller Marketplace label and one line that links to the extra plugins they come with.
 - Plugins: Remove the Marketplace menu item and show Add Plugin on every site, whatever its admin interface.
+- Protect: Offer an upgrade for Scan results and settings on Atomic plans without self-serve Scan.
 - Protect: Show the Protect page on Atomic Personal and Premium plans once My Jetpack is turned on there, instead of only an upgrade prompt.
 - Themes: record which Add Themes tab a theme purchase click came from.
 - Themes: Show the Marketplace tab on the Add Themes screen of every WordPress.com site.
