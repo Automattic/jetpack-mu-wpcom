@@ -55,6 +55,7 @@ This is an alpha version! The changes listed here are not final.
 - Remove obsolete guards and fallbacks.
 
 ### Fixed
+- Block editor: Prevent the editor from crashing on browsers without Intl.Segmenter, such as Firefox before 125.
 - Code block: Restore line wrapping for blocks created with the original Code block.
 - Code block: Show code left to right on right-to-left sites.
 - Coming Soon: keep a shared site open on the pages its share link leads to, when the browser does not send the share cookie.
