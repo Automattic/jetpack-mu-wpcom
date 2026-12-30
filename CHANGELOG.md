@@ -22,6 +22,7 @@ This is an alpha version! The changes listed here are not final.
 - Dashboard: Show a domain owner a notice when a domain's contact email still needs ICANN verification.
 - PayPal Payment Buttons: Add a percentage rollout of the new editor on WordPress.com, set to 0%, with a kill switch.
 - Plugins: Show a premium plugin's price and a Purchase button in its details modal on Add Plugins.
+- Premium Analytics: Offer the AI tab setting on WordPress.com Simple.
 - Site Setup: Offer the WordPress Agent to Free sites in the discovery experiment.
 - Users: Label the user who purchased the site's plan as "Plan Owner" in the Users list.
 - View tokens: Let the WordPress.com apps show a site that is still Coming Soon in a frame, with a short-lived token from WordPress.com.
