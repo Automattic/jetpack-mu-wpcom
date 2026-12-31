@@ -48,6 +48,7 @@ This is an alpha version! The changes listed here are not final.
 - Plugins: Remove the Marketplace menu item and show Add Plugin on every site, whatever its admin interface.
 - Protect: Offer an upgrade for Scan results and settings on Atomic plans without self-serve Scan.
 - Protect: Show the Protect page on Atomic Personal and Premium plans once My Jetpack is turned on there, instead of only an upgrade prompt.
+- Scan: Show the Scan upgrade only on plans that include the daily scan.
 - Themes: record which Add Themes tab a theme purchase click came from.
 - Themes: Show the Marketplace tab on the Add Themes screen of every WordPress.com site.
 - Update package dependencies.
