@@ -36,6 +36,7 @@ This is an alpha version! The changes listed here are not final.
 - AI Launchpad: From 29 December 2026, open the wizard on the "Guide me" or "Build with AI" choice for every English-language administrator of a Free site, when the experiment ends.
 - Handle non-array returns from `WP_REST_Request::get_json_params()`.
 - Launchpad: Lead plugin tasks to wp-admin on every site, whatever its admin interface.
+- Launchpad: Stop showing the "Select a design" task, and link "Select a design" to the Themes page, since its Calypso flow was removed.
 - My Jetpack: In a feature's details, list only what every WordPress.com plan that includes the feature gives, and nothing for Search, which those plans include only as Classic Search. Describe Backup without promising real-time backups or one-click restores.
 - My Jetpack: On Atomic sites, send the Social upgrade to the WordPress.com plans that include Social's paid features.
 - My Jetpack: Say that real-time backups and restores come with the Business and Commerce plans.
