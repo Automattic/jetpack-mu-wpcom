@@ -36,7 +36,7 @@
 	},
 	"require-dev": {
 		"automattic/jetpack-monetize": "^0.5.5-alpha",
-		"automattic/jetpack-podcast": "^2.4.1",
+		"automattic/jetpack-podcast": "^2.4.2-alpha",
 		"automattic/phpunit-select-config": "^1.0.13",
 		"brain/monkey": "^2.6.2",
 		"yoast/phpunit-polyfills": "^4.0.0"
