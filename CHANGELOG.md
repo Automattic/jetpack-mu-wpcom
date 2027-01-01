@@ -66,6 +66,7 @@ This is an alpha version! The changes listed here are not final.
 - Code block: Show code left to right on right-to-left sites.
 - Coming Soon: keep a shared site open on the pages its share link leads to, when the browser does not send the share cookie.
 - Custom CSS: Apply a private site's visibility settings to its linked stylesheet.
+- Do not try to set cookies if headers are already sent.
 - Global Styles: Record one impression each time the editor's premium styles notice is shown, and record its clicks as editor clicks with the right editor.
 - Google Analytics: Stop leaving a "missing the tracking ID" comment in the page source after Google Analytics is turned off.
 - Launchpad: Link the "Write a welcome message" task to the Welcome email message section in Newsletter settings.
