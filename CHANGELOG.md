@@ -57,6 +57,7 @@ This is an alpha version! The changes listed here are not final.
 
 ### Removed
 - Admin bar: Remove the "Free domain" upsell chip experiment, and show the free-to-paid and monthly-to-annual sidebar notices to everyone again.
+- Launchpad: Remove the retired design-first, assembler-first and link-in-bio checklists, and clear those intents from the sites still on them.
 - Remove obsolete guards and fallbacks.
 
 ### Fixed
