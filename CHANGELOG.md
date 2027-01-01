@@ -17,6 +17,7 @@ This is an alpha version! The changes listed here are not final.
 
 ### Added
 - Agents Manager: Add an experiment, off by default, that shows the AI chat on non-editor wp-admin screens of sites with the WordPress Agent on.
+- Atomic: Invite visitors who open a post through a shared link to subscribe to the person who shared it, behind a feature flag that is off by default.
 - Code block: Add a "Wrap text" setting.
 - Dashboard: Add a banner about gifting a WordPress.com site.
 - Dashboard: Show a domain owner a notice when a domain's contact email still needs ICANN verification.
